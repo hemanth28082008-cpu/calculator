@@ -336,9 +336,7 @@ To design and develop a simple calculator using HTML, CSS, and JavaScript to per
 
 ## OUTPUT
 
-
-
-![alt text](<Screenshot 2026-12-07 104939.png>)
+<img width="732" height="538" alt="Screenshot 2026-12-07 104939" src="https://github.com/user-attachments/assets/dd3c4def-eeb4-438e-961e-569c6e74c5cb" />
 
 
 
